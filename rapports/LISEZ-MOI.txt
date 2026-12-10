@@ -1,0 +1,10 @@
+Placez ici les rapports PDF de vos projets, avec exactement ces noms :
+
+Rapport_SuperCar.pdf
+Rapport_VMS.pdf
+Rapport_Trading.pdf
+Rapport_ATM.pdf
+Rapport_Payroll.pdf
+Rapport_Kot_Robert.pdf
+
+(Ou modifiez le champ report de chaque projet dans data.js.)
