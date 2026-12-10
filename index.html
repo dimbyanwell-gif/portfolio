@@ -3,59 +3,161 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Mon Portfolio</title>
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      margin: 0;
-      color: #222;
-      line-height: 1.6;
-    }
-    header {
-      background: #1f3a5f;
-      color: white;
-      padding: 60px 20px;
-      text-align: center;
-    }
-    section {
-      max-width: 800px;
-      margin: 40px auto;
-      padding: 0 20px;
-    }
-    h2 {
-      border-bottom: 2px solid #1f3a5f;
-      padding-bottom: 6px;
-    }
-    footer {
-      text-align: center;
-      padding: 20px;
-      background: #f2f2f2;
-    }
-  </style>
+  <title>Anwell THOMAS – Informatique, relation client & polyvalence | Madagascar</title>
+  <meta name="description" content="Portfolio d'Anwell THOMAS, basé à Madagascar : développement web et bases de données (PHP, Java, SQL), mais aussi service client, caisse et accueil. Un profil polyvalent, sérieux et autonome.">
+  <meta name="theme-color" content="#0b1b3a">
+  <meta property="og:title" content="Anwell THOMAS – Informatique, relation client & polyvalence">
+  <meta property="og:description" content="Développement web, bases de données, service client et accueil.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
-    <h1>Bonjour, je suis Anwell </h1>
-    <p>Ta profession ou ce que tu apprends</p>
-  </header>
+<a class="skip" href="#main">Aller au contenu</a>
 
-  <section>
-    <h2>À propos</h2>
-    <p>Écris ici 2 ou 3 phrases pour te présenter.</p>
-  </section>
+<!-- ============ NAVIGATION ============ -->
+<header class="header" id="header">
+  <nav class="nav container" aria-label="Navigation principale">
+    <a href="#accueil" class="logo">AT<span>.</span></a>
+    <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+    <ul class="menu" id="menu">
+      <li><a href="#accueil">Accueil</a></li>
+      <li><a href="#apropos">À propos</a></li>
+      <li><a href="#competences">Compétences</a></li>
+      <li><a href="#experiences">Expériences</a></li>
+      <li><a href="#projets">Projets</a></li>
+      <li><a href="#contact" class="btn btn-sm">Contact</a></li>
+    </ul>
+  </nav>
+</header>
 
-  <section>
-    <h2>Projets</h2>
-    <p>Tes projets apparaîtront ici.</p>
-  </section>
+<main id="main">
+<!-- ============ ACCUEIL ============ -->
+<section class="hero" id="accueil">
+  <div class="container hero-grid">
+    <div class="hero-text reveal">
+      <h1>Un profil <span class="accent">sérieux, polyvalent</span> et à l’aise avec les gens comme avec le code.</h1>
+      <p class="typed-line">Mes domaines : <span id="typed" aria-live="off"></span><span class="caret">|</span></p>
+      <p class="lead">Je suis Anwell THOMAS, étudiant en BTS Informatique à Madagascar. J’ai conçu des sites et des applications de gestion, et je travaille aussi au contact du public (café, caisse, magasin). Selon votre besoin, vous trouverez ici mes projets informatiques ou mon expérience du service et de l’accueil.</p>
+      <div class="actions">
+        <a href="#projets" class="btn">Voir mes projets</a>
+        <a href="#experiences" class="btn btn-ghost">Voir mon parcours</a>
+        <!-- MODIFIABLE : chemin du CV -->
+        <a href="CV_THOMAS_Anwell.pdf" class="btn btn-ghost" download>Télécharger mon CV</a>
+      </div>
+      <ul class="socials" aria-label="Liens professionnels">
+        <li><a href="https://github.com/dimbyanwell-gif/Project.git" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="mailto:dimbyanwell@gmail.com">Email</a></li>
+      </ul>
+    </div>
+    <div class="hero-photo reveal">
+      <div class="photo-frame">
+        <!-- MODIFIABLE : remplacer par <img src="photo.jpg" alt="Portrait d'Anwell THOMAS" width="400" height="480"> -->
+      <img src="anwell.png" alt="Portrait d'Anwell THOMAS" width="400" height="480">      </div>
+      <div class="badge">Informatique<br><strong>& Service</strong></div>
+    </div>
+  </div>
+  <ul class="container strengths reveal" aria-label="Mes atouts">
+    <li class="card"><h3>Informatique</h3><p>Sites web, applications de gestion et bases de données, du besoin à la mise en ligne.</p></li>
+    <li class="card"><h3>Relation client</h3><p>Accueil, conseil, caisse et service : savoir écouter et rester aimable, même sous pression.</p></li>
+    <li class="card"><h3>Fiabilité</h3><p>Rigoureux, autonome et à l’aise en équipe, qu’il s’agisse de code ou de service.</p></li>
+  </ul>
+</section>
 
-  <section>
-    <h2>Contact</h2>
-    <p>Ton adresse e-mail ici.</p>
-  </section>
+<!-- ============ À PROPOS ============ -->
+<section class="section alt" id="apropos">
+  <div class="container">
+    <header class="sec-head reveal"><p class="eyebrow">À propos</p><h2>Un parcours mêlant technique et contact humain</h2></header>
+    <div class="about-grid">
+      <div class="card reveal">
+        <h3>Présentation</h3>
+        <p>Déterminé, sérieux et autonome, j’aime comprendre un besoin puis y répondre concrètement. En informatique, j’ai réalisé des applications complètes lors de mes stages (Oracle APEX chez CIEL Textile, site de commande en PHP/MySQL pour Kot Robert). Au quotidien, j’ai aussi appris le contact client comme barista, caissier et staff en magasin.</p>
+        <h3>Ce que je recherche</h3>
+        <p>Un stage, une alternance ou un poste où je peux apprendre et être utile : en informatique (développement, bases de données, support) ou dans un métier de service où la relation client et la rigueur comptent.</p>
+      </div>
+      <div class="card reveal">
+        <h3>Formation</h3>
+        <ul class="timeline">
+          <li><strong>2026</strong> BTS Services Informatiques aux Organisations (option SLAM) – MCCI Business School</li>
+          <li><strong>2024</strong> Baccalauréat général, spécialité mathématiques – E.S.P Crescendo</li>
+          <li><strong>2023</strong> Formation Bureautique – Nir'Info Antananarivo</li>
+          <li><strong>2023</strong> BEPC – Collège Le Paradis des Enfants</li>
+        </ul>
+        <h3>Langues</h3>
+        <p>Français : bilingue · Anglais : niveau scolaire · Espagnol : niveau scolaire</p>
+      </div>
+    </div>
+  </div>
+</section>
 
-  <footer>
-    <p>© 2026 TON PRÉNOM</p>
-  </footer>
+<!-- ============ COMPÉTENCES ============ -->
+<section class="section" id="competences">
+  <div class="container">
+    <header class="sec-head reveal"><p class="eyebrow">Compétences</p><h2>Ce que je sais faire</h2></header>
+    <div class="skills" id="skills"></div> <!-- généré par script.js (tableau SKILLS) -->
+  </div>
+</section>
+
+<!-- ============ EXPÉRIENCES ============ -->
+<section class="section alt" id="experiences">
+  <div class="container">
+    <header class="sec-head reveal"><p class="eyebrow">Expériences professionnelles</p><h2>Du service client au développement</h2></header>
+    <ol class="xp">
+      <li class="reveal"><span class="date">Juil. 2026</span><div class="card"><h3>Barista</h3><p class="org">Macchiato Club</p><p>Préparation et service de boissons, conseil et fidélisation de la clientèle, respect des standards de qualité.</p><ul class="tech" aria-label="Compétences mises en œuvre"><li>Relation client</li><li>Rapidité</li><li>Travail en équipe</li></ul></div></li>
+      <li class="reveal"><span class="date">Fév. 2026</span><div class="card"><h3>Stagiaire Développeur Web</h3><p class="org">KOT ROBERT</p><p>Création d’un site de commande en ligne pour un restaurant : l’interface que voient les clients (HTML, CSS, JavaScript) et la partie serveur avec sa base de données (PHP, MySQL).</p><ul class="tech" aria-label="Compétences mises en œuvre"><li>Informatique</li><li>Travail en équipe</li><li>Autonomie</li></ul></div></li>
+      <li class="reveal"><span class="date">Déc. 2025</span><div class="card"><h3>Staff polyvalent</h3><p class="org">GEMO</p><p>Accueil et conseil clientèle, mise en rayon, réassort et organisation du magasin.</p><ul class="tech" aria-label="Compétences mises en œuvre"><li>Relation client</li><li>Organisation</li><li>Polyvalence</li></ul></div></li>
+      <li class="reveal"><span class="date">Juil. 2025</span><div class="card"><h3>Stagiaire Développeur Full Stack</h3><p class="org">CIEL TEXTILE (FLOREAL)</p><p>Développement d’applications web avec Oracle APEX, bases de données SQL / PL/SQL, traitements de données avec Oracle et TOAD.</p><ul class="tech" aria-label="Compétences mises en œuvre"><li>Informatique</li><li>Données</li><li>Rigueur</li></ul></div></li>
+      <li class="reveal"><span class="date">Fév. 2025</span><div class="card"><h3>Caissier</h3><p class="org">INTERMART</p><p>Accueil et encaissement des clients, gestion des paiements et des opérations de caisse.</p><ul class="tech" aria-label="Compétences mises en œuvre"><li>Relation client</li><li>Fiabilité</li><li>Sens des chiffres</li></ul></div></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ PROJETS ============ -->
+<section class="section" id="projets">
+  <div class="container">
+    <header class="sec-head reveal"><p class="eyebrow">Projets réalisés</p><h2>Une sélection de mes réalisations</h2></header>
+    <div class="filters" role="group" aria-label="Filtrer les projets">
+      <button class="chip active" data-filter="all">Tous</button>
+      <button class="chip" data-filter="scolaire">Scolaires</button>
+      <button class="chip" data-filter="perso">Personnels</button>
+      <button class="chip" data-filter="stage">Stage</button>
+    </div>
+    <div class="projects" id="projects"></div> <!-- généré par script.js (tableau PROJECTS) -->
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="section alt" id="contact">
+  <div class="container contact-grid">
+    <div class="reveal">
+      <p class="eyebrow">Contact</p>
+      <h2>Travaillons ensemble</h2>
+      <p class="lead">Stage, emploi, mission ou simple question, dans l’informatique comme dans le service : écrivez-moi, je réponds rapidement.</p>
+      <ul class="infos">
+        <!-- MODIFIABLE -->
+        <li><strong>Email</strong><a href="mailto:dimbyanwell@gmail.com">dimbyanwell@gmail.com</a></li>
+        <li><strong>Téléphone</strong><a href="tel:+261385656204">+261 38 56 562 04</a></li>
+        <li><strong>Localisation</strong>Madagascar</li>
+        <li><strong>Code</strong><a href="https://github.com/dimbyanwell-gif/Project.git" target="_blank" rel="noopener">GitHub</a></li>
+      </ul>
+    </div>
+    <form class="card reveal" id="form" novalidate>
+      <div class="field"><label for="name">Nom</label><input id="name" name="name" type="text" autocomplete="name" required><small class="err" aria-live="polite"></small></div>
+      <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required><small class="err" aria-live="polite"></small></div>
+      <div class="field"><label for="msg">Message</label><textarea id="msg" name="msg" rows="5" required></textarea><small class="err" aria-live="polite"></small></div>
+      <button class="btn" type="submit">Envoyer le message</button>
+      <p class="status" id="status" role="status"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="footer"><div class="container"><p>© <span id="year"></span> Anwell THOMAS · Informatique & relation client</p></div></footer>
+<button class="top" id="top" aria-label="Retour en haut">↑</button>
+<script src="data.js" defer></script>
+<script src="script.js" defer></script>
 </body>
 </html>
